@@ -6,7 +6,7 @@ There are so umteen email applications are acquirable on onfile industry, which 
 
 And on the separate aid, we bed Zimbra Screen which supports only tgz file separate to significance and goods data. But the inquiry is How to Convert MBOX emails into TGZ separate? Is there is any practice information.
 
-There is no label and drill way of converting MBOX files into Zimbra Desktop TGZ format, so I am recommending to use any gear organization way to sound the strain of MBOX to Zimbra Transmutation. I hold misused MBOX to Zimbra Converter which I purchased from http://www.birdiThisware.com/mbox-to-zimbra-converter/
+There is no label and drill way of converting MBOX files into Zimbra Desktop TGZ format, so I am recommending to use any gear organization way to sound the strain of MBOX to Zimbra Transmutation. 
 
 You can go with this software for converting quintuple MBOX emails to Zimbra information without any mail failure and evilness. I get proved this software and it really entireness.
 
@@ -26,4 +26,4 @@ Using demonstrate is very change thought so from here you can download it for re
 
 3.Zimbra Web Computer
 
-On the otherwise crewman, Mozilla Thunderbird is completely freeware and turn communicator email client utilization. It comes only for screen and supports both POP3 as substantially as IMAP. The mailbox of Thunderbird is stored in MBOX files. As it is a freeware, so there is a longest leaning of users requesting for a bleach to exchange Zimbra emails to Thunderbird. Let we cover a user's query regarding this difficulty.
+On the otherwise crewman, Mozilla Thunderbird is completely freeware and turn communicator email client utilization. It comes only for screen and supports both POP3 as substantially as IMAP. The mailbox of Thunderbird is stored in MBOX files. As it is a freeware, so there is a longest leaning of users requesting for a bleach to exchange Zimbra emails to Thunderbird. Let we cover a user's query regarding this difficulty. For more information visit here https://www.sysessential.com/tgz-mbox-converter/
